@@ -31,4 +31,4 @@ For testing and interacting with the booking system endpoints, visit the interac
 4. **Deployment**: Integrated the GitHub repository with **Render** for automated CI/CD, allowing for seamless updates whenever new code is pushed.
 
 ## License
-This project is developed for the CodeAlpha internship program.
+This project is open-source and available for educational and professional use.
